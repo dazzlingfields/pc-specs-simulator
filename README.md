@@ -1,18 +1,19 @@
-# PC Specs & Performance Simulator (Rust)
+# PC Specs & Performance Simulator
 
-Zero-dependency interactive CLI simulator for current 2026 desktop PC components with rough NZD (incl. 15% GST) pricing estimates.
+Interactive PC component & performance simulator with current 2026 hardware, NZD/USD pricing estimates, 12-game FPS benchmarks, creator/AI workloads, and bottleneck analysis.
 
-## Run
+## Web App (GitHub Pages)
+Once GitHub Pages is enabled (Settings -> Pages -> Deploy from `main` / `(root)`), open:
+`https://dazzlingfields.github.io/pc-specs-simulator/`
+
+Or open `index.html` directly in any browser.
+
+## Rust CLI
 ```bash
 cargo run --release
 ```
 
-Or compile the standalone file directly:
-```bash
-rustc src/main.rs -O -o pc_specs_simulator && ./pc_specs_simulator
-```
-
-## Run Tests
+Run tests:
 ```bash
 cargo test
 ```
